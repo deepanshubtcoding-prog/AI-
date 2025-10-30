@@ -189,6 +189,8 @@ def extractJson(Physics, Chemistry, Maths):
     print("Mapping DataFrames extracted.")
     print(mapping)
     result = merge_models(result)
+    print("Models merged.")
+    print(json.dumps(result, ensure_ascii=False, indent=2))
     
     result = apply_set_mappings(result, mapping)
     result =  json.dumps(result, ensure_ascii=False,indent =2)
